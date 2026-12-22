@@ -1,0 +1,56 @@
+{
+  "name": "@postmate/cli",
+  "version": "0.4.3",
+  "private": false,
+  "type": "module",
+  "description": "Postmate CLI - run API collections from the terminal and expose them to AI agents over MCP",
+  "main": "dist/index.js",
+  "keywords": [
+    "api",
+    "cli",
+    "testing",
+    "postman-alternative",
+    "automation",
+    "mcp",
+    "ai-agent",
+    "qa-automation"
+  ],
+  "author": "Shyam Narayan Yadav",
+  "license": "MIT",
+  "homepage": "https://www.postmateclient.com/ci-cd/cli-reference",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/postmate-client/postmate-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/postmate-client/postmate-cli/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "@postmate/core": "^0.14.6",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "rimraf": "^6.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "bin": {
+    "pmc": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
