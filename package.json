@@ -1,6 +1,6 @@
 {
   "name": "@postmate/cli",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "private": false,
   "type": "module",
   "description": "Postmate CLI - run API collections from the terminal and expose them to AI agents over MCP",
